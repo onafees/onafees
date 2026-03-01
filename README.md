@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## Hi, I'm Omi
 <!--
 **onafees/onafees** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +13,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am a Systems Engineer and Protocol Auditor with a Master of Mathematics in Computer Science (focusing on Compilers and Distributed Systems).
+
+My focus is on the robustness of distributed state machines. I operate independent mainnet validators and am deeply interested in consensus layer mechanics, state transition correctness, and building deterministic test infrastructure.
+
+Core Stack: Python (pytest), Go, Linux, CI/CD Pipeline Automation, Reverse Engineering.
+
+Currently experimenting with consensus layer state verification. See my pinned repositories below.
+
